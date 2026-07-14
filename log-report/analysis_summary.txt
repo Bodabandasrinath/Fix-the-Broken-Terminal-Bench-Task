@@ -1,0 +1,22 @@
+Log Analysis Summary
+====================
+Total requests: 6
+Unique clients: 3
+Most popular path: /index.html
+Traffic label: medium-traffic
+Training status: fine-tuned
+Evaluation score: 0.60
+Load factor: 2.00
+Optimization note: capacity stressed
+Combinatorial count: 18
+Request/client ratio: 2.00
+Throughput: 2.00
+Efficiency: 0.50
+Artifacts: report.json, analysis_summary.txt
+Operational status: healthy
+Risk level: low
+Compliance note: within expected thresholds
+Workflow stage: approved
+Audit flag: clear
+Game score: 75
+Game state: victory
